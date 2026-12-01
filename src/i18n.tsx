@@ -160,6 +160,16 @@ const uk = {
     iosTop: 'Завантажити в',
     ios: 'App Store',
   },
+  support: {
+    kicker: 'Підтримати',
+    title: 'Без інвесторів.\nБез реклами. З вами.',
+    subtitle:
+      'Анонімний месенджер із наскрізним шифруванням робить маленька українська команда власним коштом. Ми не продаємо дані — у нас їх просто немає. Тому розвиток тримається на вашій підтримці.',
+    goals: ['сервери сповіщень і дзвінків', 'власний ретранслятор', 'App Store і Google Play', 'тестові телефони'],
+    cta: 'Задонатити в банку',
+    note: 'monobank · картка, Apple Pay, Google Pay',
+    jarName: 'Банка Cubechat',
+  },
   footer: {
     tagline:
       'Зашифрований, анонімний, безсерверний обмін повідомленнями через Bluetooth LE-мережу. Без акаунтів. Без серверів. Без інтернету.',
@@ -188,6 +198,7 @@ const uk = {
           { label: 'Зроблено на Flutter ↗', href: 'https://flutter.dev' },
           { label: 'Дорожня карта', href: '#' },
           { label: 'Конфіденційність', href: '/privacy.html' },
+          { label: 'Підтримати ♥', href: '#support' },
         ],
       },
     ],
@@ -350,6 +361,16 @@ const en: Dict = {
     iosTop: 'Download on the',
     ios: 'App Store',
   },
+  support: {
+    kicker: 'Support us',
+    title: 'No investors.\nNo ads. Just you.',
+    subtitle:
+      "This anonymous, end-to-end encrypted messenger is built by a small Ukrainian team on its own money. We don't sell data — we simply don't have any. So the project grows on your support.",
+    goals: ['push & call servers', 'our own relay', 'App Store & Google Play', 'test phones'],
+    cta: 'Donate to the jar',
+    note: 'monobank · card, Apple Pay, Google Pay',
+    jarName: 'Cubechat jar',
+  },
   footer: {
     tagline:
       'Encrypted, anonymous, serverless messaging over a Bluetooth LE mesh. No accounts. No servers. No internet required.',
@@ -378,6 +399,7 @@ const en: Dict = {
           { label: 'Built with Flutter ↗', href: 'https://flutter.dev' },
           { label: 'Roadmap', href: '#' },
           { label: 'Privacy', href: '/privacy.html' },
+          { label: 'Support us ♥', href: '#support' },
         ],
       },
     ],

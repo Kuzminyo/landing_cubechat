@@ -7,6 +7,7 @@ import Features from './components/Features'
 import Security from './components/Security'
 import Philosophy from './components/Philosophy'
 import Download from './components/Download'
+import Support from './components/Support'
 import Footer from './components/Footer'
 import { useI18n } from './i18n'
 
@@ -46,6 +47,7 @@ export default function App() {
         <Security />
         <Philosophy />
         <Download />
+        <Support />
       </main>
       <Footer />
     </div>
